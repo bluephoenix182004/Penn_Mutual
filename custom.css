@@ -1,0 +1,36 @@
+/* Hide the default text input */
+.chat-widget input[type="text"] {
+  display: none !important;
+}
+
+/* Create dropdown container */
+.chat-widget::after {
+  content: "";
+  display: block;
+}
+
+/* Style dropdown */
+.chat-widget select.product-dropdown {
+  width: 100%;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  margin-top: 10px;
+  background-color: #ffffff;
+}
+
+/* Dropdown options */
+.chat-widget select.product-dropdown option {
+  font-size: 14px;
+}
+
+/* Label text */
+.chat-widget::before {
+  content: "Please select Life or Annuity below:";
+  display: block;
+  font-size: 13px;
+  margin-bottom: 6px;
+  color: #333;
+}
+``
